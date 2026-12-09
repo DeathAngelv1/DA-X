@@ -34,7 +34,7 @@ app.permanent_session_lifetime = timedelta(days=30)
 initialize_database()
 
 # ---------------------------------------
-# Authentication
+# Authentication.
 # ---------------------------------------
 
 app.register_blueprint(auth_bp)
